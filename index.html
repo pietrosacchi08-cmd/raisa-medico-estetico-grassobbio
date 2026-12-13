@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dott.ssa Raisa Munteanu — Medicina Estetica a Grassobbio</title>
-  <meta name="description" content="Dott.ssa Raisa Munteanu, Medico di Medicina Generale e Medico Estetico a Grassobbio (BG). Valutazione clinica, protocolli personalizzati e risultati reali. Prenotazione su MioDottore." />
+  <meta name="description" content="Dott.ssa Raisa Munteanu, Medico di Medicina Generale e Medico Estetico a Grassobbio (BG). Valutazione clinica, trattamenti, prezzi trasparenti, recensioni reali e prenotazione su MioDottore o WhatsApp." />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -97,16 +97,29 @@
         <span class="font-serif text-base sm:text-xl font-bold tracking-tight text-[#18181B]">Dott.ssa Raisa Munteanu</span>
         <span class="text-[10px] uppercase tracking-[0.2em] text-[#3F3F46] font-bold hidden sm:inline">Medicina Estetica</span>
       </div>
-      <a
-        href="https://www.miodottore.it/profilo/raisa-munteanu"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Prenota una consulenza sul profilo MioDottore della Dott.ssa Raisa Munteanu"
-        class="pointer-events-auto bg-[#18181B]/95 backdrop-blur-md hover:bg-[#18181B] text-white px-4 py-2 rounded-full text-xs font-semibold flex items-center gap-2 shadow-md transition active:scale-95"
-      >
-        <i class="fa-regular fa-calendar-check text-champagne text-sm"></i>
-        <span>Prenota</span>
-      </a>
+      <div class="pointer-events-auto flex items-center gap-2">
+        <a
+          id="header-whatsapp-cta"
+          href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20ricevere%20informazioni%20sui%20trattamenti%20di%20medicina%20estetica%20a%20Grassobbio."
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Scrivi su WhatsApp al numero +39 327 775 9589"
+          class="bg-white/95 hover:bg-[#F3EFEA] backdrop-blur-md text-[#18181B] border border-[#18181B]/20 px-3.5 py-2 rounded-full text-xs font-semibold flex items-center gap-1.5 shadow-sm transition active:scale-95"
+        >
+          <i class="fa-brands fa-whatsapp text-emerald-700 text-sm"></i>
+          <span class="hidden sm:inline">WhatsApp</span>
+        </a>
+        <a
+          href="https://www.miodottore.it/profilo/raisa-munteanu"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Prenota una consulenza sul profilo MioDottore della Dott.ssa Raisa Munteanu"
+          class="bg-[#18181B]/95 backdrop-blur-md hover:bg-[#18181B] text-white px-4 py-2 rounded-full text-xs font-semibold flex items-center gap-2 shadow-md transition active:scale-95"
+        >
+          <i class="fa-regular fa-calendar-check text-champagne text-sm"></i>
+          <span>Prenota</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -136,6 +149,7 @@
           <img
             id="before-img"
             src="scroll-hero-filler-labbra-prima.jpeg"
+            onerror="this.onerror=null;this.src='https://placehold.co/900x1200/3F3F46/FAF8F5?text=Prima+del+trattamento+(Filler+Labbra)';"
             alt="Prima del trattamento: labbra dal contorno poco definito e texture visibile, primo piano del volto"
             class="hero-img w-full h-full object-cover object-center"
             fetchpriority="high"
@@ -154,6 +168,7 @@
           <img
             id="after-img"
             src="scroll-hero-filler-labbra-dopo.jpeg"
+            onerror="this.onerror=null;this.src='https://placehold.co/900x1200/C5A059/18181B?text=Dopo+1%C2%AA+seduta+(Filler+Labbra)';"
             alt="Dopo il trattamento: labbra idratate, definite e proporzionate, primo piano del volto"
             class="hero-img w-full h-full object-cover object-center"
             fetchpriority="high"
@@ -211,10 +226,10 @@
               <span>Prenota una consulenza</span>
             </a>
             <a
-              href="#protocolli"
+              href="#servizi-prezzi"
               class="hidden sm:inline-flex items-center justify-center bg-white/15 hover:bg-white/25 backdrop-blur-md text-white border border-white/30 px-5 py-3.5 rounded-2xl font-medium text-sm text-center transition"
             >
-              Esplora i Protocolli
+              Servizi e Prezzi
             </a>
           </div>
         </div>
@@ -243,6 +258,7 @@
         <div class="rounded-[2rem] overflow-hidden shadow-xl border border-champagne/50 bg-alabaster">
           <img
             src="dottoressa-raisa-munteanu-medico-estetico%20(2).jpeg"
+            onerror="this.onerror=null;this.src='https://placehold.co/800x1000/F3EFEA/18181B?text=Dott.ssa+Raisa+Munteanu';"
             alt="Dott.ssa Raisa Munteanu in camice bianco con stetoscopio nel suo ambulatorio a Grassobbio"
             class="w-full h-[420px] sm:h-[520px] object-cover object-[50%_28%]"
             loading="lazy"
@@ -285,42 +301,107 @@
           </li>
         </ul>
 
-        <a
-          href="https://www.miodottore.it/profilo/raisa-munteanu"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center justify-center gap-2.5 bg-[#18181B] hover:bg-[#27272A] text-white px-6 py-3.5 rounded-2xl font-semibold text-sm shadow-md transition active:scale-95"
-        >
-          <i class="fa-regular fa-calendar-check text-champagne"></i>
-          <span>Prenota una consulenza</span>
-        </a>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a
+            href="https://www.miodottore.it/profilo/raisa-munteanu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 bg-[#18181B] hover:bg-[#27272A] text-white px-6 py-3.5 rounded-2xl font-semibold text-sm shadow-md transition active:scale-95"
+          >
+            <i class="fa-regular fa-calendar-check text-champagne"></i>
+            <span>Prenota una consulenza</span>
+          </a>
+          <a
+            href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20chiedere%20informazioni%20per%20una%20consulenza%20di%20medicina%20estetica."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-[#F3EFEA] text-[#18181B] border border-[#18181B]/20 px-5 py-3.5 rounded-2xl font-semibold text-sm shadow-sm transition active:scale-95"
+          >
+            <i class="fa-brands fa-whatsapp text-emerald-700 text-base"></i>
+            <span>Scrivi su WhatsApp</span>
+          </a>
+        </div>
       </div>
 
     </div>
   </section>
 
   <!-- =====================================================================
-       SEZIONE 3: PROTOCOLLI AD ALTA PRECISIONE (3 CARD)
+       SEZIONE 3: SERVIZI SPECIFICI E PREZZI (MioDottore) + PROTOCOLLI
        ===================================================================== -->
-  <section id="protocolli" class="py-16 sm:py-24 px-5 sm:px-10 max-w-6xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-      <span class="text-xs uppercase tracking-[0.25em] text-[#3F3F46] font-bold">Eccellenza Clinica</span>
+  <section id="servizi-prezzi" class="py-16 sm:py-24 px-5 sm:px-10 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+      <span class="text-xs uppercase tracking-[0.25em] text-[#3F3F46] font-bold">Prestazioni & Tariffe</span>
       <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-[#18181B] mt-2 mb-4">
-        Protocolli ad Alta Precisione
+        Servizi e Prezzi
       </h2>
       <p class="text-[#3F3F46] text-sm sm:text-base leading-relaxed">
-        Ogni trattamento inizia con una valutazione diagnostica personalizzata. La prenotazione del consulto avviene sul profilo MioDottore della Dott.ssa Munteanu.
+        Tariffe di riferimento riportate sul profilo MioDottore della Dott.ssa Munteanu. Ogni percorso parte da una valutazione medica per definire l'indicazione corretta.
       </p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+    <!-- Griglia Prestazioni Specifiche con Prezzi -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-10">
+      <div class="bg-white rounded-2xl p-5 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[#3F3F46] font-bold mb-1.5">Qualità cutanea</p>
+          <h3 class="font-serif text-xl font-semibold text-[#18181B] mb-2">Biorivitalizzazione</h3>
+          <p class="text-xs text-[#3F3F46] leading-relaxed mb-4">Idratazione profonda e biostimolazione per distendere rughe sottili e ridare tono.</p>
+        </div>
+        <p class="font-serif text-2xl font-bold text-[#18181B] pt-3 border-t border-champagne/40">70 €</p>
+      </div>
 
-      <!-- CARD 1: Biorivitalizzazione Avanzata -->
+      <div class="bg-white rounded-2xl p-5 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[#3F3F46] font-bold mb-1.5">Adiposità localizzate</p>
+          <h3 class="font-serif text-xl font-semibold text-[#18181B] mb-2">Criolipolisi</h3>
+          <p class="text-xs text-[#3F3F46] leading-relaxed mb-4">Trattamento mirato non chirurgico per il rimodellamento delle aree adipose localizzate.</p>
+        </div>
+        <p class="font-serif text-2xl font-bold text-[#18181B] pt-3 border-t border-champagne/40">da 70 €</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-5 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[#3F3F46] font-bold mb-1.5">Compattamento</p>
+          <h3 class="font-serif text-xl font-semibold text-[#18181B] mb-2">Radiofrequenza</h3>
+          <p class="text-xs text-[#3F3F46] leading-relaxed mb-4">Stimolazione termica controllata per sostenere i tessuti e migliorare la lassità cutanea.</p>
+        </div>
+        <p class="font-serif text-2xl font-bold text-[#18181B] pt-3 border-t border-champagne/40">da 70 €</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-5 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[#3F3F46] font-bold mb-1.5">Volumi & Contorni</p>
+          <h3 class="font-serif text-xl font-semibold text-[#18181B] mb-2">Filler</h3>
+          <p class="text-xs text-[#3F3F46] leading-relaxed mb-4">Definizione e armonizzazione mirata (come labbra e profili) nel rispetto delle proporzioni.</p>
+        </div>
+        <p class="font-serif text-2xl font-bold text-[#18181B] pt-3 border-t border-champagne/40">da 150 €</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-5 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.18em] text-[#3F3F46] font-bold mb-1.5">Rughe d'espressione</p>
+          <h3 class="font-serif text-xl font-semibold text-[#18181B] mb-2">Botox</h3>
+          <p class="text-xs text-[#3F3F46] leading-relaxed mb-4">Distensione mirata della mimica del terzo superiore del viso con effetto naturale.</p>
+        </div>
+        <p class="font-serif text-2xl font-bold text-[#18181B] pt-3 border-t border-champagne/40">da 200 €</p>
+      </div>
+    </div>
+
+    <p class="text-center text-xs text-[#3F3F46] max-w-2xl mx-auto mb-14 leading-relaxed">
+      I prezzi di alcune prestazioni possono variare a seconda del singolo caso e dell'area da trattare, dopo valutazione medica in studio.
+    </p>
+
+    <!-- 3 Card Approfondimento Protocolli -->
+    <div id="protocolli" class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+
+      <!-- CARD 1: Biorivitalizzazione -->
       <article class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#18181B]/10 hover:border-champagne transition-all flex flex-col justify-between group">
         <div>
           <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
             <img
               src="trattamenti-iniettivi-viso-estetica.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x500/F3EFEA/18181B?text=Biorivitalizzazione+e+Filler';"
               alt="Trattamento iniettivo di medicina estetica sul viso eseguito in ambulatorio"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
               loading="lazy"
@@ -331,17 +412,17 @@
             </span>
           </div>
           <h3 class="font-serif text-2xl font-semibold text-[#18181B] mb-2">
-            Biorivitalizzazione Avanzata
+            Biorivitalizzazione e Filler
           </h3>
           <p class="text-[#3F3F46] text-sm leading-relaxed mb-6">
-            Complesso bio-attivo di acido ialuronico puro e peptidi biomimetici per distendere le rughe sottili e restituire compattezza e luminosità senza alterare i lineamenti.
+            Protocolli iniettivi mirati per idratazione profonda, qualità della pelle e armonizzazione naturale di labbra e lineamenti dopo valutazione clinica.
           </p>
         </div>
 
         <div class="pt-4 border-t border-champagne/40">
           <div class="flex items-center justify-between text-xs text-[#3F3F46] mb-4">
-            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> 35 min • Zero recupero</span>
-            <span class="font-semibold text-[#18181B]">Su valutazione</span>
+            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> Consulto incluso</span>
+            <span class="font-bold text-[#18181B]">70 € · Filler da 150 €</span>
           </div>
           <a
             href="https://www.miodottore.it/profilo/raisa-munteanu"
@@ -350,38 +431,39 @@
             class="w-full bg-[#18181B] hover:bg-[#27272A] text-white py-3.5 px-4 rounded-2xl font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-95"
           >
             <i class="fa-regular fa-calendar-check text-base text-champagne"></i>
-            <span>Prenota una consulenza</span>
+            <span>Prenota su MioDottore</span>
           </a>
         </div>
       </article>
 
-      <!-- CARD 2: Laser Medicale di Precisione -->
+      <!-- CARD 2: Criolipolisi e Radiofrequenza -->
       <article class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#18181B]/10 hover:border-champagne transition-all flex flex-col justify-between group">
         <div>
           <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
             <img
               src="trattamenti-viso-estetica-medica.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x500/F3EFEA/18181B?text=Criolipolisi+e+Radiofrequenza';"
               alt="Trattamento viso di medicina estetica in ambulatorio medico"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
               loading="lazy"
               decoding="async"
             />
             <span class="absolute top-3 left-3 bg-[#18181B]/90 backdrop-blur-md text-white text-[10px] uppercase tracking-widest px-3 py-1 rounded-full font-bold">
-              Texture & Uniformità
+              Tono & Rimodellamento
             </span>
           </div>
           <h3 class="font-serif text-2xl font-semibold text-[#18181B] mb-2">
-            Laser Medicale di Precisione
+            Criolipolisi e Radiofrequenza
           </h3>
           <p class="text-[#3F3F46] text-sm leading-relaxed mb-6">
-            Resurfacing delicato non ablativo per levigare la grana irregolare della pelle, attenuare discromie e stimolare nuovo collagene endogeno.
+            Tecnologie non invasive per trattare adiposità localizzate e migliorare compattezza, texture e tenuta dei tessuti senza interventi chirurgici.
           </p>
         </div>
 
         <div class="pt-4 border-t border-champagne/40">
           <div class="flex items-center justify-between text-xs text-[#3F3F46] mb-4">
-            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> 40 min • Check-up incluso</span>
-            <span class="font-semibold text-[#18181B]">Su valutazione</span>
+            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> Valutazione in studio</span>
+            <span class="font-bold text-[#18181B]">Da 70 €</span>
           </div>
           <a
             href="https://www.miodottore.it/profilo/raisa-munteanu"
@@ -390,38 +472,39 @@
             class="w-full bg-[#18181B] hover:bg-[#27272A] text-white py-3.5 px-4 rounded-2xl font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-95"
           >
             <i class="fa-regular fa-calendar-check text-base text-champagne"></i>
-            <span>Prenota una consulenza</span>
+            <span>Prenota su MioDottore</span>
           </a>
         </div>
       </article>
 
-      <!-- CARD 3: Rimodellamento Non Invasivo -->
+      <!-- CARD 3: Botox e Trattamenti Viso -->
       <article class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#18181B]/10 hover:border-champagne transition-all flex flex-col justify-between group">
         <div>
           <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
             <img
               src="skincare-medica-luminosita-viso.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x500/F3EFEA/18181B?text=Botox+e+Percorsi+Viso';"
               alt="Trattamento skincare medico per la luminosità e la compattezza del viso"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
               loading="lazy"
               decoding="async"
             />
             <span class="absolute top-3 left-3 bg-[#18181B]/90 backdrop-blur-md text-white text-[10px] uppercase tracking-widest px-3 py-1 rounded-full font-bold">
-              Lifting & Silhouette
+              Espressione & Luminosità
             </span>
           </div>
           <h3 class="font-serif text-2xl font-semibold text-[#18181B] mb-2">
-            Rimodellamento Non Invasivo
+            Botox e Percorsi Viso
           </h3>
           <p class="text-[#3F3F46] text-sm leading-relaxed mb-6">
-            Sinergia di radiofrequenza multipolare e stimolazione profonda per ridefinire l'ovale del viso e tonificare i tessuti corporei senza bisturi.
+            Trattamento delle rughe d'espressione e protocolli dedicati a luminosità, compattezza e freschezza del volto con approccio misurato.
           </p>
         </div>
 
         <div class="pt-4 border-t border-champagne/40">
           <div class="flex items-center justify-between text-xs text-[#3F3F46] mb-4">
-            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> 45 min • Effetto lifting</span>
-            <span class="font-semibold text-[#18181B]">Su valutazione</span>
+            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> Piano personalizzato</span>
+            <span class="font-bold text-[#18181B]">Botox da 200 €</span>
           </div>
           <a
             href="https://www.miodottore.it/profilo/raisa-munteanu"
@@ -430,7 +513,7 @@
             class="w-full bg-[#18181B] hover:bg-[#27272A] text-white py-3.5 px-4 rounded-2xl font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-95"
           >
             <i class="fa-regular fa-calendar-check text-base text-champagne"></i>
-            <span>Prenota una consulenza</span>
+            <span>Prenota su MioDottore</span>
           </a>
         </div>
       </article>
@@ -459,6 +542,7 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-filler-labbra.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Filler+Labbra';"
               alt="Caso clinico di filler labbra: labbra più definite e proporzionate"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -475,6 +559,7 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-ringiovanimento-viso.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Ringiovanimento+Viso';"
               alt="Caso clinico di ringiovanimento del viso: pelle più tonica e luminosa"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -491,6 +576,7 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-rigenerazione-pelle.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Rigenerazione+Pelle';"
               alt="Caso clinico di rigenerazione della pelle: texture più uniforme"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -507,6 +593,7 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-definizione-viso-mandibola.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Definizione+Mandibola';"
               alt="Caso clinico di definizione del viso e della mandibola: contorno più netto"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -523,6 +610,7 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-smagliature-corpo.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Smagliature+Corpo';"
               alt="Caso clinico di trattamento delle smagliature sul corpo"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -539,6 +627,7 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-rivitalizzazione-viso-occhi.jpeg"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Rivitalizzazione+Viso+e+Occhi';"
               alt="Caso clinico di rivitalizzazione del viso e del contorno occhi"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -571,7 +660,84 @@
   </section>
 
   <!-- =====================================================================
-       SEZIONE 5: SELETTORE INTERATTIVO RAPIDO (OBIETTIVO -> PRENOTAZIONE)
+       SEZIONE 5: RECENSIONI VERIFICATE (COERENTI CON AMBITO ESTETICO/CLINICO)
+       ===================================================================== -->
+  <section id="recensioni" class="py-16 sm:py-24 px-5 sm:px-10 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+      <span class="text-xs uppercase tracking-[0.25em] text-[#3F3F46] font-bold">Riprova Sociale</span>
+      <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-[#18181B] mt-2 mb-4">
+        Recensioni dei pazienti
+      </h2>
+      <p class="text-[#3F3F46] text-sm sm:text-base leading-relaxed">
+        Riscontri raccolti su Google Maps sull'esperienza in ambulatorio, sull'ascolto e sui trattamenti di medicina estetica.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
+      <article class="bg-white rounded-3xl p-6 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-champagne text-sm tracking-tight" aria-label="5 stelle su 5">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </span>
+            <span class="text-xs text-[#3F3F46] font-medium">Un anno fa · Google Maps</span>
+          </div>
+          <p class="text-[#18181B] text-sm sm:text-base leading-relaxed mb-4">
+            “Drssa gentilissima e ottimo medico, ho fatto da lei trattamenti di medicina estetica con un risultato spettacolare. Tornerò a breve per altri trattamenti. Consigliatissima”
+          </p>
+        </div>
+        <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#3F3F46]">deni stephanie rossi</p>
+      </article>
+
+      <article class="bg-white rounded-3xl p-6 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-champagne text-sm tracking-tight" aria-label="5 stelle su 5">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </span>
+            <span class="text-xs text-[#3F3F46] font-medium">Un anno fa · Google Maps</span>
+          </div>
+          <p class="text-[#18181B] text-sm sm:text-base leading-relaxed mb-4">
+            “Ho effettuato delle sedute di criolipolisi dalla Dott.ssa Raissa, risultato fantastico! Grazie”
+          </p>
+        </div>
+        <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#3F3F46]">Walter Casulli</p>
+      </article>
+
+      <article class="bg-white rounded-3xl p-6 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-champagne text-sm tracking-tight" aria-label="5 stelle su 5">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </span>
+            <span class="text-xs text-[#3F3F46] font-medium">3 mesi fa · Google Maps</span>
+          </div>
+          <p class="text-[#18181B] text-sm sm:text-base leading-relaxed mb-4">
+            “Ho avuto il piacere di conoscerla oggi, molto professionale, chiara e gentile.. La consiglio sicuramente”
+          </p>
+        </div>
+        <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#3F3F46]">Joseane Cassetti</p>
+      </article>
+
+      <article class="bg-white rounded-3xl p-6 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-champagne text-sm tracking-tight" aria-label="5 stelle su 5">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </span>
+            <span class="text-xs text-[#3F3F46] font-medium">8 mesi fa · Google Maps</span>
+          </div>
+          <p class="text-[#18181B] text-sm sm:text-base leading-relaxed mb-4">
+            “La professionalità, gentilezza, ascolto e chiarezza nelle spiegazioni. Grazie Dottoressa Raisa M.”
+          </p>
+        </div>
+        <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#3F3F46]">Marina Galusca</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SEZIONE 6: SELETTORE INTERATTIVO RAPIDO (OBIETTIVO -> PRENOTAZIONE)
        ===================================================================== -->
   <section class="py-14 sm:py-20 px-5 sm:px-10">
     <div class="max-w-4xl mx-auto bg-[#18181B] text-white rounded-[2.25rem] p-6 sm:p-12 shadow-2xl border border-champagne/50 relative overflow-hidden">
@@ -588,55 +754,55 @@
           Scegli il tuo obiettivo, poi prenota il consulto
         </h2>
         <p class="text-[#E4E4E7] text-sm sm:text-base mb-8 max-w-2xl">
-          Seleziona l'area su cui desideri intervenire: trovi la descrizione del protocollo. La prenotazione avviene sul profilo MioDottore della Dott.ssa Munteanu, con data e orario a tua scelta.
+          Seleziona l'area su cui desideri intervenire: puoi prenotare direttamente su MioDottore oppure inviare subito un messaggio personalizzato su WhatsApp.
         </p>
 
         <!-- 4 Obiettivi Cliccabili ad altissimo contrasto -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8" id="goal-selector">
           <button
             type="button"
-            onclick="selectGoal(this, 'Biorivitalizzazione Avanzata', 'Protocollo indicato per rughe sottili, pelle spenta e perdita di compattezza. Acido ialuronico puro e peptidi biomimetici, senza alterare i lineamenti.')"
+            onclick="selectGoal(this, 'Biorivitalizzazione (70 €)', 'Protocollo indicato per rughe sottili, pelle spenta e perdita di compattezza. Idratazione profonda e biostimolazione senza alterare i lineamenti.')"
             class="goal-btn active text-left p-4 rounded-2xl border border-champagne bg-white/15 transition flex items-center justify-between cursor-pointer"
           >
             <div>
               <span class="block text-xs text-white uppercase tracking-wider font-bold">Viso & Prime Rughe</span>
-              <span class="font-semibold text-sm sm:text-base text-white">Biorivitalizzazione Avanzata</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Biorivitalizzazione (70 €)</span>
             </div>
             <i class="fa-solid fa-check-circle text-champagne text-lg"></i>
           </button>
 
           <button
             type="button"
-            onclick="selectGoal(this, 'Laser Medicale di Precisione', 'Indicato per grana irregolare, discromie e pori dilatati. Resurfacing non ablativo che stimola nuovo collagene, con tempi di recupero ridotti.')"
+            onclick="selectGoal(this, 'Criolipolisi e Radiofrequenza (da 70 €)', 'Trattamenti mirati per adiposità localizzate e compattezza cutanea, senza bisturi e con valutazione medica preliminare.')"
             class="goal-btn text-left p-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 transition flex items-center justify-between cursor-pointer"
           >
             <div>
-              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Texture & Uniformità</span>
-              <span class="font-semibold text-sm sm:text-base text-white">Laser Medicale di Precisione</span>
+              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Corpo & Tono</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Criolipolisi / Radiofrequenza (da 70 €)</span>
             </div>
             <i class="fa-regular fa-circle text-white/40 text-lg"></i>
           </button>
 
           <button
             type="button"
-            onclick="selectGoal(this, 'Rimodellamento Non Invasivo', 'Indicato per ovale poco definito e tessuti da tonificare. Radiofrequenza multipolare e stimolazione profonda, senza bisturi.')"
+            onclick="selectGoal(this, 'Filler (da 150 €)', 'Definizione e armonizzazione mirata di labbra e profili del viso nel rispetto delle proporzioni naturali.')"
             class="goal-btn text-left p-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 transition flex items-center justify-between cursor-pointer"
           >
             <div>
-              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Tono & Contorno Viso</span>
-              <span class="font-semibold text-sm sm:text-base text-white">Rimodellamento Non Invasivo</span>
+              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Labbra & Volumi</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Filler (da 150 €)</span>
             </div>
             <i class="fa-regular fa-circle text-white/40 text-lg"></i>
           </button>
 
           <button
             type="button"
-            onclick="selectGoal(this, 'Prima Visita', 'Un consulto in cui si valutano pelle, struttura del viso e storia medica. Serve a capire se e quale trattamento è davvero indicato, senza alcun obbligo di proseguire.')"
+            onclick="selectGoal(this, 'Botox (da 200 €)', 'Distensione mirata delle rughe d\'espressione con approccio conservativo e consulto diagnostico riservato.')"
             class="goal-btn text-left p-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 transition flex items-center justify-between cursor-pointer"
           >
             <div>
-              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Prima Visita</span>
-              <span class="font-semibold text-sm sm:text-base text-white">Check-up Diagnostico Riservato</span>
+              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Espressione Viso</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Botox (da 200 €)</span>
             </div>
             <i class="fa-regular fa-circle text-white/40 text-lg"></i>
           </button>
@@ -651,32 +817,44 @@
             </span>
             <span class="text-white font-bold uppercase tracking-wider text-[11px]">Valutazione medica</span>
           </div>
-          <p id="goal-title" class="font-serif text-xl text-white mb-1">Biorivitalizzazione Avanzata</p>
+          <p id="goal-title" class="font-serif text-xl text-white mb-1">Biorivitalizzazione (70 €)</p>
           <p id="goal-description" class="text-sm text-[#E4E4E7] leading-relaxed">
-            Protocollo indicato per rughe sottili, pelle spenta e perdita di compattezza. Acido ialuronico puro e peptidi biomimetici, senza alterare i lineamenti.
+            Protocollo indicato per rughe sottili, pelle spenta e perdita di compattezza. Idratazione profonda e biostimolazione senza alterare i lineamenti.
           </p>
           <p class="text-[11px] text-[#E4E4E7]/80 mt-3 leading-relaxed">
-            La prenotazione si completa su MioDottore: scegli data e orario in autonomia, senza telefonate né moduli da compilare.
+            Prenota la data su MioDottore oppure invia subito la tua richiesta su WhatsApp al numero +39 327 775 9589.
           </p>
         </div>
 
-        <!-- CTA Principale -->
-        <a
-          id="miodottore-cta"
-          href="https://www.miodottore.it/profilo/raisa-munteanu"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="w-full bg-[#C5A059] hover:bg-[#A8843E] text-[#18181B] font-bold py-4 px-6 rounded-2xl text-sm sm:text-base flex items-center justify-center gap-3 shadow-xl transition active:scale-95"
-        >
-          <i class="fa-regular fa-calendar-check text-2xl"></i>
-          <span>Prenota su MioDottore (1-Tap)</span>
-        </a>
+        <!-- CTA Principali: MioDottore + WhatsApp personalizzato -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a
+            id="miodottore-cta"
+            href="https://www.miodottore.it/profilo/raisa-munteanu"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 bg-[#C5A059] hover:bg-[#A8843E] text-[#18181B] font-bold py-4 px-6 rounded-2xl text-sm sm:text-base flex items-center justify-center gap-3 shadow-xl transition active:scale-95"
+          >
+            <i class="fa-regular fa-calendar-check text-xl"></i>
+            <span>Prenota su MioDottore</span>
+          </a>
+          <a
+            id="goal-whatsapp-cta"
+            href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20informazioni%20per%20Biorivitalizzazione%20(70%20%E2%82%AC)%20presso%20lo%20studio%20di%20Grassobbio."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 bg-white/15 hover:bg-white/25 text-white border border-white/30 font-semibold py-4 px-6 rounded-2xl text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-lg transition active:scale-95"
+          >
+            <i class="fa-brands fa-whatsapp text-emerald-400 text-xl"></i>
+            <span>Chiedi su WhatsApp</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- =====================================================================
-       SEZIONE 6: CONTATTI / ORIENTAMENTO
+       SEZIONE 7: CONTATTI / ORIENTAMENTO (WHATSAPP + NUMERO + MIODOTTORE)
        ===================================================================== -->
   <section id="contatti" class="py-16 sm:py-24 px-5 sm:px-10 max-w-6xl mx-auto">
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-14 items-center">
@@ -684,6 +862,7 @@
       <div class="rounded-[2rem] overflow-hidden shadow-xl border border-champagne/50 bg-alabaster">
         <img
           src="ambulatorio-medico-grassobbio-esterno.jpeg"
+          onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Ambulatorio+Via+Cristoforo+Colombo+3,+Grassobbio';"
           alt="Ingresso dell'Ambulatorio Medico di Grassobbio, in Via Cristoforo Colombo 3"
           class="w-full h-[320px] sm:h-[460px] object-cover object-center"
           loading="lazy"
@@ -694,7 +873,7 @@
       <div>
         <span class="text-xs uppercase tracking-[0.25em] text-[#3F3F46] font-bold">Contatti</span>
         <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-[#18181B] mt-2 mb-5">
-          Dove ricevo
+          Dove ricevo e contatti diretti
         </h2>
 
         <address class="not-italic mb-6">
@@ -702,7 +881,16 @@
           <p class="text-[#3F3F46] text-base">24050 Grassobbio (BG)</p>
         </address>
 
-        <ul class="space-y-2.5 mb-7 text-sm text-[#18181B]">
+        <ul class="space-y-3 mb-7 text-sm text-[#18181B]">
+          <li class="flex items-start gap-3">
+            <i class="fa-solid fa-phone text-champagne mt-1"></i>
+            <span>
+              Telefono / WhatsApp:
+              <a href="tel:+393277759589" class="font-bold underline decoration-champagne underline-offset-4 hover:text-[#3F3F46]">
+                +39 327 775 9589
+              </a>
+            </span>
+          </li>
           <li class="flex items-start gap-3">
             <i class="fa-regular fa-clock text-champagne mt-1"></i>
             <span>Solo su appuntamento</span>
@@ -717,24 +905,35 @@
           </li>
         </ul>
 
+        <!-- Messaggio WhatsApp personalizzato al posto del form -->
+        <div class="bg-alabaster/80 border border-champagne/40 rounded-2xl p-4 sm:p-5 mb-5">
+          <p class="text-xs uppercase tracking-[0.16em] text-[#3F3F46] font-bold mb-1.5">
+            Messaggio WhatsApp personalizzato pronto all'invio
+          </p>
+          <p id="whatsapp-preview-text" class="text-xs sm:text-sm text-[#18181B] italic leading-relaxed">
+            “Buongiorno Dott.ssa Munteanu, vorrei ricevere informazioni sui trattamenti di medicina estetica e sulle disponibilità a Grassobbio.”
+          </p>
+        </div>
+
         <div class="flex flex-col sm:flex-row gap-3">
           <a
-            href="https://www.miodottore.it/profilo/raisa-munteanu"
+            id="contact-whatsapp-cta"
+            href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20ricevere%20informazioni%20sui%20trattamenti%20di%20medicina%20estetica%20e%20sulle%20disponibilit%C3%A0%20a%20Grassobbio."
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center justify-center gap-2.5 bg-[#18181B] hover:bg-[#27272A] text-white px-6 py-3.5 rounded-2xl font-semibold text-sm shadow-md transition active:scale-95"
           >
-            <i class="fa-regular fa-calendar-check text-champagne"></i>
-            <span>Prenota una consulenza</span>
+            <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+            <span>Invia messaggio su WhatsApp</span>
           </a>
           <a
-            href="https://raisamedicoestetico.it"
+            href="https://www.miodottore.it/profilo/raisa-munteanu"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-[#F3EFEA] text-[#18181B] border border-[#18181B]/20 px-6 py-3.5 rounded-2xl font-semibold text-sm shadow-sm transition active:scale-95"
           >
-            <i class="fa-solid fa-globe text-champagne"></i>
-            <span>Sito ufficiale</span>
+            <i class="fa-regular fa-calendar-check text-champagne"></i>
+            <span>Prenota su MioDottore</span>
           </a>
         </div>
       </div>
@@ -747,7 +946,7 @@
        ===================================================================== -->
   <footer class="border-t border-champagne/40 pt-12 pb-28 md:pb-12 px-5 sm:px-10 text-center text-xs text-[#3F3F46] max-w-6xl mx-auto">
     <p class="font-serif text-lg font-bold text-[#18181B] mb-1">Dott.ssa Raisa Munteanu — MEDICINA ESTETICA</p>
-    <p class="mb-1 font-medium">Via Cristoforo Colombo 3, 24050 Grassobbio (BG)</p>
+    <p class="mb-1 font-medium">Via Cristoforo Colombo 3, 24050 Grassobbio (BG) · Tel/WhatsApp: <a href="tel:+393277759589" class="underline">+39 327 775 9589</a></p>
     <p class="mb-4 font-medium">Ricevimento su appuntamento • Consulenza personalizzata in cabina</p>
     <p class="text-[11px] text-[#3F3F46]/80">
       Tutti i protocolli sono preceduti da diagnosi cutanea personalizzata • Trattamenti su appuntamento
@@ -762,25 +961,37 @@
        ===================================================================== -->
   <div
     id="mobile-sticky-bar"
-    class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-ivory/95 backdrop-blur-lg border-t border-obsidian/10 px-4 py-3 shadow-[0_-8px_25px_rgba(0,0,0,0.08)] transition-all duration-300 ease-out opacity-0 pointer-events-none translate-y-full"
+    class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-ivory/95 backdrop-blur-lg border-t border-obsidian/10 px-3.5 py-3 shadow-[0_-8px_25px_rgba(0,0,0,0.08)] transition-all duration-300 ease-out opacity-0 pointer-events-none translate-y-full"
   >
-    <a
-      id="miodottore-mobile-sticky"
-      href="https://www.miodottore.it/profilo/raisa-munteanu"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="w-full bg-[#18181B] active:bg-[#27272A] text-white py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2.5 shadow-lg"
-    >
-      <i class="fa-regular fa-calendar-check text-xl text-champagne"></i>
-      <span>Prenota su MioDottore (1-Tap)</span>
-    </a>
+    <div class="flex items-center gap-2">
+      <a
+        id="whatsapp-mobile-sticky"
+        href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20ricevere%20informazioni%20sui%20trattamenti%20di%20medicina%20estetica%20a%20Grassobbio."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bg-white text-[#18181B] border border-[#18181B]/20 py-3.5 px-4 rounded-2xl font-semibold text-xs flex items-center justify-center gap-1.5 shadow-sm active:scale-95"
+      >
+        <i class="fa-brands fa-whatsapp text-emerald-700 text-lg"></i>
+        <span>WhatsApp</span>
+      </a>
+      <a
+        id="miodottore-mobile-sticky"
+        href="https://www.miodottore.it/profilo/raisa-munteanu"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex-1 bg-[#18181B] active:bg-[#27272A] text-white py-3.5 px-4 rounded-2xl font-semibold text-xs flex items-center justify-center gap-2 shadow-lg"
+      >
+        <i class="fa-regular fa-calendar-check text-base text-champagne"></i>
+        <span>Prenota su MioDottore</span>
+      </a>
+    </div>
   </div>
 
   <!-- =====================================================================
        MOTORE JAVASCRIPT: SCROLLYTELLING 60FPS + SELETTORE OBIETTIVO
        ===================================================================== -->
   <script>
-    // 1. Selettore obiettivo: aggiorna la descrizione del protocollo
+    // 1. Selettore obiettivo: aggiorna la descrizione e il messaggio WhatsApp personalizzato
     function selectGoal(btnElement, goalTitle, goalDescription) {
       try {
         const allBtns = document.querySelectorAll('.goal-btn');
@@ -815,6 +1026,19 @@
 
         const descEl = document.getElementById('goal-description');
         if (descEl) descEl.textContent = goalDescription;
+
+        const customMsg = `Buongiorno Dott.ssa Munteanu, vorrei ricevere informazioni per ${goalTitle} presso lo studio di Grassobbio.`;
+        const encodedMsg = encodeURIComponent(customMsg);
+        const waUrl = `https://wa.me/393277759589?text=${encodedMsg}`;
+
+        const goalWaCta = document.getElementById('goal-whatsapp-cta');
+        if (goalWaCta) goalWaCta.href = waUrl;
+
+        const contactWaCta = document.getElementById('contact-whatsapp-cta');
+        if (contactWaCta) contactWaCta.href = waUrl;
+
+        const previewText = document.getElementById('whatsapp-preview-text');
+        if (previewText) previewText.textContent = `“${customMsg}”`;
 
       } catch (err) {
         console.error('Errore aggiornamento selettore obiettivo:', err);
