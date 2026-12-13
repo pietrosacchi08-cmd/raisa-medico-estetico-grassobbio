@@ -89,34 +89,34 @@
 <body class="font-sans selection:bg-champagne/30 selection:text-obsidian pb-24 md:pb-0">
 
   <!-- =====================================================================
-       HEADER MINIMALE IN CIMA ALLO SCHERMO
+       HEADER MINIMALE IN CIMA ALLO SCHERMO (Ottimizzato per schermi stretti)
        ===================================================================== -->
-  <header class="fixed top-3.5 left-0 right-0 z-50 px-4 sm:px-10 py-1 pointer-events-none">
-    <div class="max-w-6xl mx-auto flex items-center justify-between">
-      <div class="pointer-events-auto bg-[#FAF8F5]/90 backdrop-blur-md px-4 py-2 rounded-full border border-[#18181B]/15 shadow-sm flex items-center gap-2">
-        <span class="font-serif text-base sm:text-xl font-bold tracking-tight text-[#18181B]">Dott.ssa Raisa Munteanu</span>
-        <span class="text-[10px] uppercase tracking-[0.2em] text-[#3F3F46] font-bold hidden sm:inline">Medicina Estetica</span>
+  <header class="fixed top-3 left-0 right-0 z-50 px-3.5 sm:px-10 py-1 pointer-events-none">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-2">
+      <div class="pointer-events-auto bg-[#FAF8F5]/92 backdrop-blur-md px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full border border-[#18181B]/15 shadow-sm flex items-center gap-2 min-w-0">
+        <span class="font-serif text-sm sm:text-xl font-bold tracking-tight text-[#18181B] truncate">Dott.ssa Raisa Munteanu</span>
+        <span class="text-[10px] uppercase tracking-[0.2em] text-[#3F3F46] font-bold hidden md:inline shrink-0">Medicina Estetica</span>
       </div>
-      <div class="pointer-events-auto flex items-center gap-2">
+      <div class="pointer-events-auto flex items-center gap-2 shrink-0">
         <a
           id="header-whatsapp-cta"
           href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20ricevere%20informazioni%20sui%20trattamenti%20di%20medicina%20estetica%20a%20Grassobbio."
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Scrivi su WhatsApp al numero +39 327 775 9589"
-          class="bg-white/95 hover:bg-[#F3EFEA] backdrop-blur-md text-[#18181B] border border-[#18181B]/20 px-3.5 py-2 rounded-full text-xs font-semibold flex items-center gap-1.5 shadow-sm transition active:scale-95"
+          class="hidden sm:flex bg-white/95 hover:bg-[#F3EFEA] backdrop-blur-md text-[#18181B] border border-[#18181B]/20 px-3.5 py-2 rounded-full text-xs font-semibold items-center gap-1.5 shadow-sm transition active:scale-95"
         >
           <i class="fa-brands fa-whatsapp text-emerald-700 text-sm"></i>
-          <span class="hidden sm:inline">WhatsApp</span>
+          <span>WhatsApp</span>
         </a>
         <a
           href="https://www.miodottore.it/profilo/raisa-munteanu"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Prenota una consulenza sul profilo MioDottore della Dott.ssa Raisa Munteanu"
-          class="bg-[#18181B]/95 backdrop-blur-md hover:bg-[#18181B] text-white px-4 py-2 rounded-full text-xs font-semibold flex items-center gap-2 shadow-md transition active:scale-95"
+          class="bg-[#18181B]/95 backdrop-blur-md hover:bg-[#18181B] text-white px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs font-semibold flex items-center gap-1.5 sm:gap-2 shadow-md transition active:scale-95"
         >
-          <i class="fa-regular fa-calendar-check text-champagne text-sm"></i>
+          <i class="fa-regular fa-calendar-check text-champagne text-xs sm:text-sm"></i>
           <span>Prenota</span>
         </a>
       </div>
@@ -149,7 +149,6 @@
           <img
             id="before-img"
             src="scroll-hero-filler-labbra-prima.jpeg"
-            onerror="this.onerror=null;this.src='https://placehold.co/900x1200/3F3F46/FAF8F5?text=Prima+del+trattamento+(Filler+Labbra)';"
             alt="Prima del trattamento: labbra dal contorno poco definito e texture visibile, primo piano del volto"
             class="hero-img w-full h-full object-cover object-center"
             fetchpriority="high"
@@ -158,7 +157,7 @@
           <div class="absolute inset-0 bg-slate-950/10"></div>
 
           <!-- Etichetta PRIMA ad altissimo contrasto -->
-          <div id="badge-before" class="absolute top-4 left-4 sm:top-6 sm:left-6 z-20 bg-[#FAF8F5]/95 backdrop-blur-md border border-[#18181B]/20 text-[#18181B] px-3.5 py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wide shadow-md transition-opacity duration-200">
+          <div id="badge-before" class="absolute top-16 sm:top-6 left-4 sm:left-6 z-20 bg-[#FAF8F5]/95 backdrop-blur-md border border-[#18181B]/20 text-[#18181B] px-3.5 py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wide shadow-md transition-opacity duration-200">
             Prima del trattamento
           </div>
         </div>
@@ -168,7 +167,6 @@
           <img
             id="after-img"
             src="scroll-hero-filler-labbra-dopo.jpeg"
-            onerror="this.onerror=null;this.src='https://placehold.co/900x1200/C5A059/18181B?text=Dopo+1%C2%AA+seduta+(Filler+Labbra)';"
             alt="Dopo il trattamento: labbra idratate, definite e proporzionate, primo piano del volto"
             class="hero-img w-full h-full object-cover object-center"
             fetchpriority="high"
@@ -258,7 +256,6 @@
         <div class="rounded-[2rem] overflow-hidden shadow-xl border border-champagne/50 bg-alabaster">
           <img
             src="dottoressa-raisa-munteanu-medico-estetico%20(2).jpeg"
-            onerror="this.onerror=null;this.src='https://placehold.co/800x1000/F3EFEA/18181B?text=Dott.ssa+Raisa+Munteanu';"
             alt="Dott.ssa Raisa Munteanu in camice bianco con stetoscopio nel suo ambulatorio a Grassobbio"
             class="w-full h-[420px] sm:h-[520px] object-cover object-[50%_28%]"
             loading="lazy"
@@ -341,7 +338,7 @@
     </div>
 
     <!-- Griglia Prestazioni Specifiche con Prezzi -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-10">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 mb-14">
       <div class="bg-white rounded-2xl p-5 border border-[#18181B]/12 shadow-sm flex flex-col justify-between">
         <div>
           <p class="text-[11px] uppercase tracking-[0.18em] text-[#3F3F46] font-bold mb-1.5">Qualità cutanea</p>
@@ -401,7 +398,6 @@
           <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
             <img
               src="trattamenti-iniettivi-viso-estetica.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x500/F3EFEA/18181B?text=Biorivitalizzazione+e+Filler';"
               alt="Trattamento iniettivo di medicina estetica sul viso eseguito in ambulatorio"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
               loading="lazy"
@@ -442,7 +438,6 @@
           <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
             <img
               src="trattamenti-viso-estetica-medica.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x500/F3EFEA/18181B?text=Criolipolisi+e+Radiofrequenza';"
               alt="Trattamento viso di medicina estetica in ambulatorio medico"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
               loading="lazy"
@@ -483,7 +478,6 @@
           <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
             <img
               src="skincare-medica-luminosita-viso.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x500/F3EFEA/18181B?text=Botox+e+Percorsi+Viso';"
               alt="Trattamento skincare medico per la luminosità e la compattezza del viso"
               class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
               loading="lazy"
@@ -542,7 +536,6 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-filler-labbra.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Filler+Labbra';"
               alt="Caso clinico di filler labbra: labbra più definite e proporzionate"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -559,7 +552,6 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-ringiovanimento-viso.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Ringiovanimento+Viso';"
               alt="Caso clinico di ringiovanimento del viso: pelle più tonica e luminosa"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -576,7 +568,6 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-rigenerazione-pelle.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Rigenerazione+Pelle';"
               alt="Caso clinico di rigenerazione della pelle: texture più uniforme"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -593,7 +584,6 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-definizione-viso-mandibola.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Definizione+Mandibola';"
               alt="Caso clinico di definizione del viso e della mandibola: contorno più netto"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -610,7 +600,6 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-smagliature-corpo.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Smagliature+Corpo';"
               alt="Caso clinico di trattamento delle smagliature sul corpo"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -627,7 +616,6 @@
           <div class="aspect-[4/3] bg-alabaster overflow-hidden">
             <img
               src="caso-clinico-rivitalizzazione-viso-occhi.jpeg"
-              onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Caso+Clinico:+Rivitalizzazione+Viso+e+Occhi';"
               alt="Caso clinico di rivitalizzazione del viso e del contorno occhi"
               class="w-full h-full object-contain"
               loading="lazy"
@@ -840,7 +828,7 @@
           </a>
           <a
             id="goal-whatsapp-cta"
-            href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20informazioni%20per%20Biorivitalizzazione%20(70%20%E2%82%AC)%20presso%20lo%20studio%20di%20Grassobbio."
+            href="https://wa.me/393277759589?text=Buongiorno%20Dott.ssa%20Munteanu%2C%20vorrei%20ricevere%20informazioni%20per%20Biorivitalizzazione%20(70%20%E2%82%AC)%20presso%20lo%20studio%20di%20Grassobbio."
             target="_blank"
             rel="noopener noreferrer"
             class="flex-1 bg-white/15 hover:bg-white/25 text-white border border-white/30 font-semibold py-4 px-6 rounded-2xl text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-lg transition active:scale-95"
@@ -862,7 +850,6 @@
       <div class="rounded-[2rem] overflow-hidden shadow-xl border border-champagne/50 bg-alabaster">
         <img
           src="ambulatorio-medico-grassobbio-esterno.jpeg"
-          onerror="this.onerror=null;this.src='https://placehold.co/800x600/F3EFEA/18181B?text=Ambulatorio+Via+Cristoforo+Colombo+3,+Grassobbio';"
           alt="Ingresso dell'Ambulatorio Medico di Grassobbio, in Via Cristoforo Colombo 3"
           class="w-full h-[320px] sm:h-[460px] object-cover object-center"
           loading="lazy"
@@ -1021,13 +1008,14 @@
           activeSub.classList.add('text-white', 'font-bold');
         }
 
+        const cleanTitle = goalTitle.trim();
         const titleEl = document.getElementById('goal-title');
-        if (titleEl) titleEl.textContent = goalTitle;
+        if (titleEl) titleEl.textContent = cleanTitle;
 
         const descEl = document.getElementById('goal-description');
-        if (descEl) descEl.textContent = goalDescription;
+        if (descEl) descEl.textContent = goalDescription.trim();
 
-        const customMsg = `Buongiorno Dott.ssa Munteanu, vorrei ricevere informazioni per ${goalTitle} presso lo studio di Grassobbio.`;
+        const customMsg = `Buongiorno Dott.ssa Munteanu, vorrei ricevere informazioni per ${cleanTitle} presso lo studio di Grassobbio.`.trim();
         const encodedMsg = encodeURIComponent(customMsg);
         const waUrl = `https://wa.me/393277759589?text=${encodedMsg}`;
 
@@ -1036,6 +1024,9 @@
 
         const contactWaCta = document.getElementById('contact-whatsapp-cta');
         if (contactWaCta) contactWaCta.href = waUrl;
+
+        const mobileWaCta = document.getElementById('whatsapp-mobile-sticky');
+        if (mobileWaCta) mobileWaCta.href = waUrl;
 
         const previewText = document.getElementById('whatsapp-preview-text');
         if (previewText) previewText.textContent = `“${customMsg}”`;
