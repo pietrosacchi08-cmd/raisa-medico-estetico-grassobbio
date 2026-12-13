@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IL TUO CENTRO — Estetica Avanzata & Rimodellamento</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond (Editoriale Lusso) & Plus Jakarta Sans (Pulizia Clinica) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome per icone pulite -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF8F5',
+            alabaster: '#F3EFEA',
+            obsidian: '#18181B',
+            champagne: '#C5A059',
+            champagneDark: '#A8843E',
+            waGreen: '#128C7E',
+            waBright: '#25D366',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #18181B;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero-frame {
+      will-change: width, height, border-radius, transform;
+      transform: translateZ(0);
+    }
+
+    .hero-img {
+      will-change: transform, filter;
+      transform: translateZ(0);
+    }
+
+    .hero-overlay-text {
+      will-change: opacity, transform;
+    }
+
+    /* Layer DOPO rivelato esclusivamente dallo scroll verticale */
+    #after-layer {
+      will-change: clip-path;
+      clip-path: inset(0 100% 0 0);
+    }
+
+    /* Sottile lama di luce oro champagne (nessuna freccia, nessuna maniglia) */
+    #split-line {
+      will-change: left, opacity;
+      left: 0%;
+    }
+
+    /* Animazione shimmer orizzontale al posto delle frecce dello scroll */
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(260%); }
+    }
+    .animate-shimmer-line {
+      animation: shimmerSweep 2.1s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+  </style>
+</head>
+<body class="font-sans selection:bg-champagne/30 selection:text-obsidian pb-24 md:pb-0">
+
+  <!-- =====================================================================
+       HEADER MINIMALE WHITE-LABEL IN CIMA ALLO SCHERMO
+       ===================================================================== -->
+  <header class="fixed top-3.5 left-0 right-0 z-50 px-4 sm:px-10 py-1 pointer-events-none">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <div class="pointer-events-auto bg-[#FAF8F5]/90 backdrop-blur-md px-4 py-2 rounded-full border border-[#18181B]/15 shadow-sm flex items-center gap-2">
+        <span class="font-serif text-lg sm:text-xl font-bold tracking-tight text-[#18181B]">IL TUO CENTRO</span>
+        <span class="text-[10px] uppercase tracking-[0.2em] text-[#3F3F46] font-bold hidden sm:inline">Estetica Avanzata</span>
+      </div>
+      <a 
+        href="https://wa.me/390000000000?text=Buongiorno%2C%20vorrei%20richiedere%20una%20consulenza%20estetica%20riservata%20presso%20IL%20TUO%20CENTRO."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pointer-events-auto bg-[#18181B]/95 backdrop-blur-md hover:bg-[#18181B] text-white px-4 py-2 rounded-full text-xs font-semibold flex items-center gap-2 shadow-md transition active:scale-95"
+      >
+        <i class="fa-brands fa-whatsapp text-waBright text-sm"></i>
+        <span>Canale Riservato</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       SEZIONE 1: HERO SCROLLYTELLING VERTICALE PURO (220vh, ZERO FRECCE)
+       ===================================================================== -->
+  <section id="scrolly-hero" class="relative h-[220vh] w-full">
+    <div class="sticky top-0 h-screen w-full flex flex-col items-center justify-center overflow-hidden">
+      
+      <!-- Titolo Introduttivo Superiore -->
+      <div id="hero-intro-header" class="hero-overlay-text text-center px-4 mb-5 z-20 max-w-2xl mt-12 sm:mt-8">
+        <p class="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-[#3F3F46] font-bold mb-2">
+          Estetica Rigenerativa & Rimodellamento
+        </p>
+        <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-semibold text-[#18181B] leading-[1.08]">
+          Dalle prime rughe alla luce, <br><span class="italic font-semibold text-[#3F3F46]">già dalla prima seduta.</span>
+        </h1>
+      </div>
+
+      <!-- Cornice Dinamica Prima/Dopo controllata al 100% dallo scroll verso il basso -->
+      <div 
+        id="hero-frame" 
+        class="hero-frame relative w-[88vw] sm:w-[70vw] md:w-[58vw] h-[50vh] sm:h-[56vh] rounded-[2rem] overflow-hidden shadow-2xl border border-champagne/60 z-10 select-none bg-[#18181B]"
+      >
+        <!-- LAYER BASE: PRIMA -->
+        <div class="absolute inset-0 w-full h-full overflow-hidden">
+          <img 
+            id="before-img"
+            src="img/prima.png" 
+            onerror="this.src='https://placehold.co/1200x900/27272A/A1A1AA?text=PRIMA+%C2%B7+Segni+di+stanchezza+e+prime+rughe'"
+            alt="Primo piano stretto del solo volto di una donna adulta con segni di stanchezza, prime rughe d'espressione e pelle non levigata" 
+            class="hero-img w-full h-full object-cover object-[50%_22%] scale-[1.28] filter contrast-[1.18] saturate-[0.68] brightness-[0.88]"
+          />
+          <div class="absolute inset-0 bg-slate-950/20"></div>
+          
+          <!-- Etichetta PRIMA ad altissimo contrasto -->
+          <div id="badge-before" class="absolute top-4 left-4 sm:top-6 sm:left-6 z-20 bg-[#FAF8F5]/95 backdrop-blur-md border border-[#18181B]/20 text-[#18181B] px-3.5 py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wide shadow-md transition-opacity duration-200">
+            Prima della seduta
+          </div>
+        </div>
+
+        <!-- LAYER SUPERIORE: DOPO 1ª SEDUTA (Volto completamente libero in alto) -->
+        <div id="after-layer" class="absolute inset-0 w-full h-full z-10 overflow-hidden">
+          <img 
+            id="after-img"
+            src="img/dopo.png" 
+            onerror="this.src='https://placehold.co/1200x900/F3EFEA/C5A059?text=DOPO+1a+SEDUTA+%C2%B7+Viso+disteso+e+luminoso'"
+            alt="Primo piano del volto luminoso, disteso e tonico dopo la prima seduta" 
+            class="hero-img w-full h-full object-cover object-[50%_18%] scale-[1.16] brightness-[1.06] saturate-[1.12] contrast-[1.03]"
+          />
+        </div>
+
+        <!-- SOTTILE LAMA DI LUCE ORO CHAMPAGNE (Elemento grafico non testuale) -->
+        <div 
+          id="split-line" 
+          class="absolute top-0 bottom-0 w-[2px] bg-[#C5A059] shadow-[0_0_20px_rgba(197,160,89,1)] z-30 pointer-events-none"
+        ></div>
+
+        <!-- Gradiente basso -->
+        <div class="absolute inset-x-0 bottom-0 h-[55%] bg-gradient-to-t from-[#18181B]/95 via-[#18181B]/60 to-transparent z-20 pointer-events-none"></div>
+
+        <!-- CONTENUTO E METRICHE COMPATTATI IN BASSO -->
+        <div 
+          id="hero-expanded-content" 
+          class="absolute inset-x-0 bottom-0 z-30 flex flex-col justify-end px-5 pb-8 pt-6 sm:p-12 md:p-14 max-w-5xl mx-auto opacity-0 translate-y-8 pointer-events-none"
+        >
+          <!-- Etichetta DOPO 1ª SEDUTA posizionata in basso sopra le pillole dati -->
+          <div class="mb-2">
+            <span class="inline-flex items-center gap-1.5 bg-[#18181B]/90 backdrop-blur-md border border-champagne/60 text-white px-3.5 py-1 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-[0.14em] shadow-md">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#25D366]"></span>
+              <span>Dopo 1ª seduta</span>
+            </span>
+          </div>
+
+          <!-- Pillole Dati ad altissimo contrasto -->
+          <div class="flex flex-wrap items-center gap-1.5 sm:gap-2.5 mb-2.5">
+            <span class="bg-[#18181B]/90 backdrop-blur-md border border-champagne/60 text-white px-3 py-0.5 rounded-full text-[10px] sm:text-xs font-bold tracking-wide flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#25D366]"></span>
+              <span>+68% Luminosità</span>
+            </span>
+            <span class="bg-[#18181B]/90 backdrop-blur-md border border-white/25 text-white px-3 py-0.5 rounded-full text-[10px] sm:text-xs font-semibold tracking-wide">
+              Effetto Lifting Immediato
+            </span>
+          </div>
+
+          <h2 class="font-serif text-2xl sm:text-4xl md:text-5xl text-white font-semibold leading-[1.12] max-w-xl mb-2">
+            Pelle distesa e compatta, prenotazione in 1-Tap.
+          </h2>
+          <p class="text-[#E4E4E7] text-xs sm:text-sm max-w-lg mb-4 leading-relaxed line-clamp-2 sm:line-clamp-none">
+            Zero moduli infiniti o telefonate a vuoto. Seleziona il tuo obiettivo e ricevi subito disponibilità su WhatsApp.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-2.5 pointer-events-auto">
+            <a 
+              href="https://wa.me/390000000000?text=Buongiorno%2C%20vorrei%20prenotare%20una%20consulenza%20estetica%20presso%20IL%20TUO%20CENTRO."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-waGreen hover:bg-[#0e7266] text-white px-5 py-3.5 rounded-2xl font-semibold text-xs sm:text-sm flex items-center justify-center gap-2.5 shadow-xl transition active:scale-95"
+            >
+              <i class="fa-brands fa-whatsapp text-lg text-waBright"></i>
+              <span>Prenota Consulenza su WhatsApp (1-Tap)</span>
+            </a>
+            <a 
+              href="#protocolli"
+              class="hidden sm:inline-flex items-center justify-center bg-white/15 hover:bg-white/25 backdrop-blur-md text-white border border-white/30 px-5 py-3.5 rounded-2xl font-medium text-sm text-center transition"
+            >
+              Esplora i Protocolli
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- INDICATORE SCORRIMENTO -->
+      <div id="scroll-indicator" class="mt-6 flex flex-col items-center gap-2.5 z-20 transition-opacity duration-300">
+        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#18181B] font-bold">
+          SCORRI VERSO IL BASSO PER RIVELARE IL RISULTATO
+        </span>
+        <div class="w-48 sm:w-56 h-[2px] bg-[#18181B]/20 rounded-full overflow-hidden relative">
+          <div class="w-2/5 h-full bg-gradient-to-r from-transparent via-[#C5A059] to-transparent animate-shimmer-line"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SEZIONE 2: PROTOCOLLI AD ALTA PRECISIONE (3 CARD CON 1-TAP WHATSAPP)
+       ===================================================================== -->
+  <section id="protocolli" class="py-16 sm:py-24 px-5 sm:px-10 max-w-6xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+      <span class="text-xs uppercase tracking-[0.25em] text-[#3F3F46] font-bold">Eccellenza Clinica</span>
+      <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-[#18181B] mt-2 mb-4">
+        Protocolli ad Alta Precisione
+      </h2>
+      <p class="text-[#3F3F46] text-sm sm:text-base leading-relaxed">
+        Ogni trattamento inizia con una valutazione diagnostica personalizzata. Tocca il protocollo di tuo interesse per aprire subito la chat riservata con messaggio già pronto.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+      
+      <!-- CARD 1: Biorivitalizzazione Avanzata -->
+      <article class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#18181B]/10 hover:border-champagne transition-all flex flex-col justify-between group">
+        <div>
+          <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
+            <img 
+              src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=800&q=80" 
+              onerror="this.src='https://placehold.co/600x400/F3EFEA/18181B?text=Biorivitalizzazione+Avanzata'"
+              alt="Biorivitalizzazione Avanzata" 
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-[#18181B]/90 backdrop-blur-md text-white text-[10px] uppercase tracking-widest px-3 py-1 rounded-full font-bold">
+              Rigenerazione Cellulare
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-[#18181B] mb-2">
+            Biorivitalizzazione Avanzata
+          </h3>
+          <p class="text-[#3F3F46] text-sm leading-relaxed mb-6">
+            Complesso bio-attivo di acido ialuronico puro e peptidi biomimetici per distendere le rughe sottili e restituire compattezza e luminosità senza alterare i lineamenti.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-champagne/40">
+          <div class="flex items-center justify-between text-xs text-[#3F3F46] mb-4">
+            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> 35 min • Zero recupero</span>
+            <span class="font-bold text-[#18181B]">Da € 180</span>
+          </div>
+          <a 
+            href="https://wa.me/390000000000?text=Buongiorno%2C%20vorrei%20informazioni%20e%20disponibilit%C3%A0%20per%20il%20protocollo%20di%20Biorivitalizzazione%20Avanzata%20presso%20IL%20TUO%20CENTRO."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full bg-waGreen hover:bg-[#0e7266] text-white py-3.5 px-4 rounded-2xl font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-95"
+          >
+            <i class="fa-brands fa-whatsapp text-base text-waBright"></i>
+            <span>Prenota Consulenza su WhatsApp (1-Tap)</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 2: Laser Medicale di Precisione -->
+      <article class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#18181B]/10 hover:border-champagne transition-all flex flex-col justify-between group">
+        <div>
+          <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
+            <img 
+              src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=800&q=80" 
+              onerror="this.src='https://placehold.co/600x400/F3EFEA/18181B?text=Laser+Medicale+di+Precisione'"
+              alt="Laser Medicale di Precisione" 
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-[#18181B]/90 backdrop-blur-md text-white text-[10px] uppercase tracking-widest px-3 py-1 rounded-full font-bold">
+              Texture & Uniformità
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-[#18181B] mb-2">
+            Laser Medicale di Precisione
+          </h3>
+          <p class="text-[#3F3F46] text-sm leading-relaxed mb-6">
+            Resurfacing delicato non ablativo per levigare la grana irregolare della pelle, attenuare discromie e stimolare nuovo collagene endogeno.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-champagne/40">
+          <div class="flex items-center justify-between text-xs text-[#3F3F46] mb-4">
+            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> 40 min • Check-up incluso</span>
+            <span class="font-bold text-[#18181B]">Da € 240</span>
+          </div>
+          <a 
+            href="https://wa.me/390000000000?text=Buongiorno%2C%20vorrei%20prenotare%20una%20valutazione%20per%20il%20trattamento%20Laser%20Medicale%20di%20Precisione%20presso%20IL%20TUO%20CENTRO."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full bg-waGreen hover:bg-[#0e7266] text-white py-3.5 px-4 rounded-2xl font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-95"
+          >
+            <i class="fa-brands fa-whatsapp text-base text-waBright"></i>
+            <span>Prenota Consulenza su WhatsApp (1-Tap)</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- CARD 3: Rimodellamento Non Invasivo -->
+      <article class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-[#18181B]/10 hover:border-champagne transition-all flex flex-col justify-between group">
+        <div>
+          <div class="relative h-48 rounded-2xl overflow-hidden mb-6 bg-alabaster">
+            <img 
+              src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=80" 
+              onerror="this.src='https://placehold.co/600x400/F3EFEA/18181B?text=Rimodellamento+Non+Invasivo'"
+              alt="Rimodellamento Non Invasivo" 
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-[#18181B]/90 backdrop-blur-md text-white text-[10px] uppercase tracking-widest px-3 py-1 rounded-full font-bold">
+              Lifting & Silhouette
+            </span>
+          </div>
+          <h3 class="font-serif text-2xl font-semibold text-[#18181B] mb-2">
+            Rimodellamento Non Invasivo
+          </h3>
+          <p class="text-[#3F3F46] text-sm leading-relaxed mb-6">
+            Sinergia di radiofrequenza multipolare e stimolazione profonda per ridefinire l'ovale del viso e tonificare i tessuti corporei senza bisturi.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-champagne/40">
+          <div class="flex items-center justify-between text-xs text-[#3F3F46] mb-4">
+            <span><i class="fa-regular fa-clock text-[#18181B] mr-1"></i> 45 min • Effetto lifting</span>
+            <span class="font-bold text-[#18181B]">Da € 290</span>
+          </div>
+          <a 
+            href="https://wa.me/390000000000?text=Buongiorno%2C%20vorrei%20fissare%20una%20consulenza%20riservata%20per%20il%20Rimodellamento%20Non%20Invasivo%20presso%20IL%20TUO%20CENTRO."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full bg-waGreen hover:bg-[#0e7266] text-white py-3.5 px-4 rounded-2xl font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-95"
+          >
+            <i class="fa-brands fa-whatsapp text-base text-waBright"></i>
+            <span>Prenota Consulenza su WhatsApp (1-Tap)</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SEZIONE 3: SELETTORE INTERATTIVO RAPIDO (3 SECONDI -> 1-TAP WHATSAPP)
+       ===================================================================== -->
+  <section class="py-14 sm:py-20 px-5 sm:px-10">
+    <div class="max-w-4xl mx-auto bg-[#18181B] text-white rounded-[2.25rem] p-6 sm:p-12 shadow-2xl border border-champagne/50 relative overflow-hidden">
+      
+      <!-- Bagliore decorativo oro champagne (solo grafico) -->
+      <div class="absolute -top-24 -right-24 w-64 h-64 bg-champagne/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10">
+        <span class="inline-flex items-center gap-2 bg-white/10 border border-champagne/50 text-white text-[11px] uppercase tracking-[0.2em] font-bold px-3.5 py-1.5 rounded-full mb-4">
+          <span class="w-1.5 h-1.5 rounded-full bg-waBright"></span>
+          <span>Accesso Diretto Senza Attese</span>
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold text-white leading-tight mb-3">
+          Scegli il tuo obiettivo e avvia la chat riservata in 3 secondi
+        </h2>
+        <p class="text-[#E4E4E7] text-sm sm:text-base mb-8 max-w-2xl">
+          Seleziona l'area su cui desideri intervenire: il sistema prepara istantaneamente il messaggio per la reception su WhatsApp senza moduli da compilare.
+        </p>
+
+        <!-- 4 Obiettivi Cliccabili ad altissimo contrasto -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8" id="goal-selector">
+          <button 
+            type="button"
+            onclick="selectGoal(this, 'Buongiorno, vorrei prenotare una consulenza per distendere le prime rughe e ridare luminosità al viso con Biorivitalizzazione Avanzata presso IL TUO CENTRO.')"
+            class="goal-btn active text-left p-4 rounded-2xl border border-champagne bg-white/15 transition flex items-center justify-between cursor-pointer"
+          >
+            <div>
+              <span class="block text-xs text-white uppercase tracking-wider font-bold">Viso & Prime Rughe</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Biorivitalizzazione Avanzata</span>
+            </div>
+            <i class="fa-solid fa-check-circle text-waBright text-lg"></i>
+          </button>
+
+          <button 
+            type="button"
+            onclick="selectGoal(this, 'Buongiorno, vorrei valutare un protocollo Laser Medicale di Precisione per levigare la grana della pelle e trattare discromie presso IL TUO CENTRO.')"
+            class="goal-btn text-left p-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 transition flex items-center justify-between cursor-pointer"
+          >
+            <div>
+              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Texture & Uniformità</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Laser Medicale di Precisione</span>
+            </div>
+            <i class="fa-regular fa-circle text-white/40 text-lg"></i>
+          </button>
+
+          <button 
+            type="button"
+            onclick="selectGoal(this, 'Buongiorno, sono interessata a una valutazione per il Rimodellamento Non Invasivo dell’ovale e dei tessuti presso IL TUO CENTRO.')"
+            class="goal-btn text-left p-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 transition flex items-center justify-between cursor-pointer"
+          >
+            <div>
+              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Tono & Contorno Viso</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Rimodellamento Non Invasivo</span>
+            </div>
+            <i class="fa-regular fa-circle text-white/40 text-lg"></i>
+          </button>
+
+          <button 
+            type="button"
+            onclick="selectGoal(this, 'Buongiorno, vorrei fissare un check-up estetico diagnostico personalizzato presso IL TUO CENTRO.')"
+            class="goal-btn text-left p-4 rounded-2xl border border-white/20 bg-white/5 hover:bg-white/10 transition flex items-center justify-between cursor-pointer"
+          >
+            <div>
+              <span class="block text-xs text-[#E4E4E7] uppercase tracking-wider font-semibold">Prima Visita</span>
+              <span class="font-semibold text-sm sm:text-base text-white">Check-up Diagnostico Riservato</span>
+            </div>
+            <i class="fa-regular fa-circle text-white/40 text-lg"></i>
+          </button>
+        </div>
+
+        <!-- Anteprima live del messaggio WhatsApp ad altissimo contrasto -->
+        <div class="bg-white/10 border border-champagne/40 rounded-2xl p-4 sm:p-5 mb-6">
+          <div class="flex items-center justify-between text-xs text-[#E4E4E7] mb-2">
+            <span class="flex items-center gap-1.5 font-medium">
+              <i class="fa-brands fa-whatsapp text-waBright"></i>
+              <span>Anteprima messaggio pronto all'invio:</span>
+            </span>
+            <span class="text-white font-bold uppercase tracking-wider text-[11px]">1-Tap Direct</span>
+          </div>
+          <p id="wa-preview-text" class="text-sm text-white italic bg-[#18181B]/90 p-3.5 rounded-xl border border-white/15 leading-relaxed">
+            "Buongiorno, vorrei prenotare una consulenza per distendere le prime rughe e ridare luminosità al viso con Biorivitalizzazione Avanzata presso IL TUO CENTRO."
+          </p>
+        </div>
+
+        <!-- CTA 1-Tap Principale -->
+        <a 
+          id="wa-dynamic-cta"
+          href="https://wa.me/390000000000?text=Buongiorno%2C%20vorrei%20prenotare%20una%20consulenza%20per%20distendere%20le%20prime%20rughe%20e%20ridare%20luminosit%C3%A0%20al%20viso%20con%20Biorivitalizzazione%20Avanzata%20presso%20IL%20TUO%20CENTRO."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full bg-waBright hover:bg-[#20bd5a] text-[#18181B] font-bold py-4 px-6 rounded-2xl text-sm sm:text-base flex items-center justify-center gap-3 shadow-xl transition active:scale-95"
+        >
+          <i class="fa-brands fa-whatsapp text-2xl"></i>
+          <span>Invia Richiesta su WhatsApp Ora (1-Tap)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FOOTER ISTITUZIONALE WHITE-LABEL MINIMALE
+       ===================================================================== -->
+  <footer class="border-t border-champagne/40 pt-12 pb-28 md:pb-12 px-5 sm:px-10 text-center text-xs text-[#3F3F46] max-w-6xl mx-auto">
+    <p class="font-serif text-lg font-bold text-[#18181B] mb-1">IL TUO CENTRO — ESTETICA AVANZATA</p>
+    <p class="mb-4 font-medium">Ricevimento su appuntamento • Consulenza personalizzata in cabina</p>
+    <p class="text-[11px] text-[#3F3F46]/80">
+      Tutti i protocolli sono preceduti da diagnosi cutanea personalizzata • Trattamenti su appuntamento
+    </p>
+  </footer>
+
+  <!-- =====================================================================
+       BARRA STICKY IN BASSO PER MOBILE (Compare solo dopo la sezione hero)
+       ===================================================================== -->
+  <div 
+    id="mobile-sticky-bar" 
+    class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-ivory/95 backdrop-blur-lg border-t border-obsidian/10 px-4 py-3 shadow-[0_-8px_25px_rgba(0,0,0,0.08)] transition-all duration-300 ease-out opacity-0 pointer-events-none translate-y-full"
+  >
+    <a 
+      id="wa-mobile-sticky"
+      href="https://wa.me/390000000000?text=Buongiorno%2C%20vorrei%20prenotare%20una%20consulenza%20estetica%20presso%20IL%20TUO%20CENTRO."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="w-full bg-waGreen active:bg-[#0e7266] text-white py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2.5 shadow-lg"
+    >
+      <i class="fa-brands fa-whatsapp text-xl text-waBright"></i>
+      <span>Prenota su WhatsApp (1-Tap)</span>
+    </a>
+  </div>
+
+  <!-- =====================================================================
+       MOTORE JAVASCRIPT: SCROLLYTELLING 60FPS + SELETTORE DINAMICO 1-TAP
+       ===================================================================== -->
+  <script>
+    // 1. Selettore Obiettivo 3 Secondi -> Aggiorna anteprima e link WhatsApp 1-Tap (Contrasto Massimo)
+    function selectGoal(btnElement, messageText) {
+      try {
+        const allBtns = document.querySelectorAll('.goal-btn');
+        allBtns.forEach(btn => {
+          btn.classList.remove('active', 'border-champagne', 'bg-white/15');
+          btn.classList.add('border-white/20', 'bg-white/5');
+          const icon = btn.querySelector('i');
+          if (icon) {
+            icon.className = 'fa-regular fa-circle text-white/40 text-lg';
+          }
+          const sub = btn.querySelector('span:first-child');
+          if (sub) {
+            sub.classList.remove('text-white', 'font-bold');
+            sub.classList.add('text-[#E4E4E7]', 'font-semibold');
+          }
+        });
+
+        btnElement.classList.remove('border-white/20', 'bg-white/5');
+        btnElement.classList.add('active', 'border-champagne', 'bg-white/15');
+        const activeIcon = btnElement.querySelector('i');
+        if (activeIcon) {
+          activeIcon.className = 'fa-solid fa-check-circle text-waBright text-lg';
+        }
+        const activeSub = btnElement.querySelector('span:first-child');
+        if (activeSub) {
+          activeSub.classList.remove('text-[#E4E4E7]', 'font-semibold');
+          activeSub.classList.add('text-white', 'font-bold');
+        }
+
+        const previewEl = document.getElementById('wa-preview-text');
+        if (previewEl) {
+          previewEl.textContent = `"${messageText}"`;
+        }
+
+        const encodedMsg = encodeURIComponent(messageText);
+        const waUrl = `https://wa.me/390000000000?text=${encodedMsg}`;
+        
+        const dynamicCta = document.getElementById('wa-dynamic-cta');
+        if (dynamicCta) dynamicCta.href = waUrl;
+
+        const mobileSticky = document.getElementById('wa-mobile-sticky');
+        if (mobileSticky) mobileSticky.href = waUrl;
+
+      } catch (err) {
+        console.error('Errore aggiornamento selettore WhatsApp:', err);
+      }
+    }
+
+    // 2. Motore Scrollytelling Prima/Dopo a 60fps + Gestione Barra Sticky Mobile
+    (function initVerticalScrollytelling() {
+      const heroSection = document.getElementById('scrolly-hero');
+      const heroFrame = document.getElementById('hero-frame');
+      const beforeImg = document.getElementById('before-img');
+      const afterImg = document.getElementById('after-img');
+      const afterLayer = document.getElementById('after-layer');
+      const splitLine = document.getElementById('split-line');
+      const badgeBefore = document.getElementById('badge-before');
+      const introHeader = document.getElementById('hero-intro-header');
+      const expandedContent = document.getElementById('hero-expanded-content');
+      const scrollIndicator = document.getElementById('scroll-indicator');
+      const mobileStickyBar = document.getElementById('mobile-sticky-bar');
+
+      if (!heroSection || !heroFrame || !afterLayer || !splitLine) return;
+
+      let ticking = false;
+
+      function applyReveal(percent) {
+        const clamped = Math.max(0, Math.min(100, percent));
+        const rightInset = 100 - clamped;
+        afterLayer.style.clipPath = `inset(0 ${rightInset}% 0 0)`;
+        splitLine.style.left = `${clamped}%`;
+        splitLine.style.opacity = (clamped <= 1 || clamped >= 99) ? '0' : '1';
+
+        if (badgeBefore) {
+          badgeBefore.style.opacity = clamped > 82 ? '0' : '1';
+        }
+      }
+
+      function updateScrollAnimation() {
+        const rect = heroSection.getBoundingClientRect();
+        const totalScrollable = heroSection.offsetHeight - window.innerHeight;
+        
+        let progress = -rect.top / totalScrollable;
+        progress = Math.max(0, Math.min(1, progress));
+
+        // Easing cubico fluido
+        const ease = 1 - Math.pow(1 - progress, 3);
+
+        const isMobile = window.innerWidth < 768;
+        const startWidth = isMobile ? 88 : 58;
+        const startHeight = isMobile ? 50 : 56;
+        const startRadius = isMobile ? 28 : 36;
+
+        // Espansione cornice fino a full-screen
+        const currentWidth = startWidth + (100 - startWidth) * ease;
+        const currentHeight = startHeight + (100 - startHeight) * ease;
+        const currentRadius = startRadius * (1 - ease);
+
+        heroFrame.style.width = `${currentWidth}vw`;
+        heroFrame.style.height = `${currentHeight}vh`;
+        heroFrame.style.borderRadius = `${currentRadius}px`;
+
+        // Zoom calibrato sul primo piano del volto (senza mai mostrare bordi esterni)
+        if (beforeImg) {
+          const beforeScale = 1.28 - (0.10 * ease);
+          beforeImg.style.transform = `scale(${beforeScale})`;
+        }
+        if (afterImg) {
+          const afterScale = 1.16 - (0.12 * ease);
+          afterImg.style.transform = `scale(${afterScale})`;
+        }
+
+        // Rivelazione progressiva Prima -> Dopo legata al 100% allo scroll verso il basso
+        applyReveal(progress * 100);
+
+        // Dissolvenza titolo superiore e barra luminosa shimmer
+        if (introHeader) {
+          const introOpacity = Math.max(0, 1 - progress * 3.2);
+          introHeader.style.opacity = introOpacity;
+          introHeader.style.transform = `translateY(${-progress * 40}px)`;
+          introHeader.style.display = introOpacity <= 0.02 ? 'none' : 'block';
+        }
+
+        if (scrollIndicator) {
+          const indOpacity = Math.max(0, 1 - progress * 4.5);
+          scrollIndicator.style.opacity = indOpacity;
+          scrollIndicator.style.display = indOpacity <= 0.02 ? 'none' : 'flex';
+        }
+
+        // Comparsa fluida metriche + CTA oltre il 55% di scroll
+        if (expandedContent) {
+          const revealProgress = Math.max(0, (progress - 0.55) / 0.45);
+          expandedContent.style.opacity = revealProgress;
+          expandedContent.style.transform = `translateY(${(1 - revealProgress) * 26}px)`;
+        }
+
+        // Mostra la barra sticky mobile SOLO dopo aver superato la sezione hero (evita doppia CTA)
+        if (mobileStickyBar) {
+          const pastHero = rect.bottom <= window.innerHeight * 0.85;
+          if (pastHero) {
+            mobileStickyBar.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-full');
+            mobileStickyBar.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+          } else {
+            mobileStickyBar.classList.add('opacity-0', 'pointer-events-none', 'translate-y-full');
+            mobileStickyBar.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+          }
+        }
+
+        ticking = false;
+      }
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          window.requestAnimationFrame(updateScrollAnimation);
+          ticking = true;
+        }
+      }, { passive: true });
+
+      window.addEventListener('resize', updateScrollAnimation, { passive: true });
+      
+      // Inizializzazione immediata al caricamento
+      updateScrollAnimation();
+    })();
+  </script>
+</body>
+</html>
